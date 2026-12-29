@@ -1,1 +1,1 @@
-# Project_Bedrock-KB-Chatbot
+Chatbot could be accessed at http://chatbot.vinayprashanth.com
